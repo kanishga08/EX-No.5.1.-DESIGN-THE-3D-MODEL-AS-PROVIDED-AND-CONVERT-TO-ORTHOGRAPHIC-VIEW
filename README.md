@@ -11,31 +11,30 @@ To create orthographic view of given 3D model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
+1. First, study the given drawing carefully and understand the shape and dimensions of the component. Identify the different views and sections shown in the drawing.
 
-### STEP-1:
-Open Fusion 360 and select file and click new file
+2. Select the top plane and draw the outer shape using the sketching tools. Add the circular portions and holes at the required positions.
 
-### STEP-2:
-Select sketch option and choose create sketch
+3. Use the extrude command to give the sketch the required thickness. This helps to create the basic 3D body of the component.
 
-### STEP-3: 
-1. Create the sketch using circle, line, trim operations as shown in figure
-2. Apply finish sketch 
+4. Create the centre circular portion according to the given dimensions. Make the required holes using the pocket or cut command.
 
-### STEP-4:
- Use the extrude option to convert the 2D to 3D.
+5. Add the side extensions and raised portions as shown in the drawing. Make sure their positions and sizes match the given design.
 
-### STEP-5:
-Switch to drawing mode from design mode 
-          
-### STEP-6:
-1. Select the base view and position the model to project from base view 
-2. Select the projected view to generate orthographic projections
+6. Apply the fillet and chamfer commands wherever required. This helps to smooth the edges and give the component a proper shape.
 
-## INPUT
-![image](https://user-images.githubusercontent.com/113594316/199408705-ed302b2a-90c3-41c0-9cc4-791a93366e2a.png)
+7. Check all the dimensions and compare the completed 3D model with the given drawing. Make any necessary corrections if needed.
 
-## OUTPUT
+8. Finally, save the completed model after checking that all the features are properly created.
+
+## INPUT:
+
+<img width="1013" height="710" alt="Screenshot 2026-12-10 092346" src="https://github.com/user-attachments/assets/5a4939da-9a52-4fff-815d-2429236e9c58" />
+
+## OUTPUT:
+
+<img width="852" height="590" alt="Screenshot 2026-12-10 091943" src="https://github.com/user-attachments/assets/1d29bcda-9c85-451f-a5ff-1a74bf06edd6" />
+
 
 
 ## RESULT:
